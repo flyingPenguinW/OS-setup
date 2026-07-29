@@ -1,0 +1,239 @@
+config_version = 8
+
+[bar.default]
+background_opacity = 0.69999998435378075
+capsule = true
+capsule_radius = 4
+capsule_thickness = 0.69999998807907104
+contact_shadow = true
+end = [ "tray", "notifications", "clipboard", "widget", "group:g1", "session" ]
+font_family = "JetBrains Mono SemiBold"
+margin_edge = 0
+margin_ends = 0
+radius = 0
+scale = 1.0500000081956387
+start = [ "launcher", "workspaces", "todo", "wallpaper", "screenshot" ]
+
+    [bar.default.actions]
+    middle = "none"
+
+    [[bar.default.capsule_group]]
+    enabled = true
+    fill = "primary"
+    foreground = "surface"
+    id = "g1"
+    members = [ "network", "brightness", "bluetooth", "volume", "battery" ]
+    opacity = 1.0
+    padding = 6.0
+    radius = 4.0
+
+[control_center]
+sidebar = "full"
+sidebar_section = "full"
+
+    [control_center.calendar]
+    show_events_card = false
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000003" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000003]
+    box_height = 272.0
+    box_width = 928.0
+    cx = 960.0
+    cy = 172.0
+    output = "eDP-1"
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
+        background = false
+
+[dock]
+auto_hide = true
+background_opacity = 0.5599999874830246
+cross_axis_padding = 4
+icon_size = 52
+item_spacing = 8
+main_axis_padding = 4
+pinned = [ "brave-origin", "nemo", "spotify", "dev.zed.Zed", "kitty", "MotrixNext", "librewolf" ]
+reserve_space = false
+show_instance_count = false
+
+[lockscreen]
+blurred_desktop = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 640.0
+    cy = 601.0
+    output = "eDP-1"
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        input_opacity = 1.0
+        input_radius = 6.0
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+
+[osd]
+background_opacity = 0.69999998435378075
+
+[plugin_settings."noctalia/wallhaven"]
+browser_placement = "floating"
+browser_position = "center"
+
+[plugins]
+auto_update = true
+enabled = [
+    "noctalia/wallhaven",
+    "noctalia/timer",
+    "noctalia/translator",
+    "noctalia/kaomoji",
+    "noctalia/notes",
+    "noctalia/bongocat",
+    "dotnetrob/cat",
+    "kenn/keybind-cheatsheet",
+    "thepunkoff/pomodoro",
+    "nightwatch75/todo",
+    "joshuaslate/shelly",
+    "noctalia/screen_recorder"
+]
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/official-plugins"
+    name = "official"
+
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/community-plugins"
+    name = "community"
+
+[shell]
+button_borders = false
+font_family = "Anthropic Sans Text Light"
+input_borders = false
+lang = "en"
+polkit_agent = true
+popup_borders = false
+ui_scale = 1.0500000081956387
+
+    [shell.launcher]
+    categories = false
+    compact = true
+    session_search = true
+    sort_by_usage = false
+
+    [shell.panel]
+    control_center_placement = "floating"
+    open_near_click_control_center = true
+    session_placement = "floating"
+    session_position = "center"
+    transparency_mode = "glass"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+
+[theme]
+builtin = "Tokyo-Night"
+community_palette = "Everforest"
+mode = "dark"
+pure_black_dark = true
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kitty", "qt", "starship" ]
+    community_ids = [ "discord", "neovim", "obsidian", "zed", "lazygit", "yazi" ]
+
+[wallpaper]
+edge_smoothness = 0.99999997764825821
+
+    [wallpaper.default]
+    path = "/home/dogship/Pictures/Wallpapers/wallhaven-yq2xol.jpg"
+
+    [wallpaper.last]
+    path = "/home/dogship/Pictures/Wallpapers/wallhaven-yq2xol.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/dogship/Pictures/Wallpapers/wallhaven-yq2xol.jpg"
+
+[widget.battery]
+display_mode = "graphic"
+hide_when_full = true
+hide_when_plugged = true
+scale = 0.65000000000000002
+show_label = false
+
+[widget.bluetooth]
+hide_when_no_connected_device = true
+scale = 1.1000000000000001
+
+[widget.brightness]
+scale = 1.1000000000000001
+show_label = false
+
+[widget.cat]
+type = "noctalia/bongocat:cat"
+
+[widget.control-center]
+glyph = "hyprland"
+
+[widget.launcher]
+font_family = "Noto Sans Georgian Bold"
+glyph = "hyprland"
+
+[widget.network]
+scale = 1.1000000000000001
+show_label = false
+
+[widget.notifications]
+hide_when_no_unread = true
+
+[widget.session]
+color = "primary"
+
+[widget.todo]
+type = "nightwatch75/todo:todo"
+
+[widget.tray]
+anchor = true
+capsule = true
+drawer = true
+icon_color = "on_surface"
+
+[widget.volume]
+scale = 1.1000000000000001
+show_label = false
+
+[widget.wallhaven]
+type = "noctalia/wallhaven:wallhaven"
+
+[widget.widget]
+type = "thepunkoff/pomodoro:widget"
+
+[widget.workspaces]
+font_family = "JetBrains Mono ExtraBold"

@@ -1,0 +1,59 @@
+{
+  "entries": [
+    {
+      "byte_size": 49,
+      "captured_at_ms": 1783325787111,
+      "data_mime_type": "text/plain;charset=utf-8",
+      "id": "1783325787111-1",
+      "mime_types": [
+        "text/plain;charset=utf-8",
+        "UTF8_STRING",
+        "COMPOUND_TEXT",
+        "TEXT",
+        "text/plain",
+        "STRING",
+        "text/plain;charset=utf-8",
+        "text/plain"
+      ],
+      "payload_path": "/home/vikash/.local/state/noctalia/clipboard/entries/1783325787111-1.bin",
+      "pinned": false,
+      "text_preview": "https://www.youtube.com/watch?v=acunHsQcHS0&t=69s"
+    },
+    {
+      "byte_size": 18,
+      "captured_at_ms": 1783323105310,
+      "data_mime_type": "text/plain;charset=utf-8",
+      "id": "1783323105310-2",
+      "mime_types": [
+        "application/glfw+clipboard-1117",
+        "TEXT",
+        "STRING",
+        "UTF8_STRING",
+        "text/plain;charset=utf-8",
+        "text/plain"
+      ],
+      "payload_path": "/home/vikash/.local/state/noctalia/clipboard/entries/1783323105310-2.bin",
+      "pinned": false,
+      "text_preview": " Plus Jakarta Sans"
+    },
+    {
+      "byte_size": 48,
+      "captured_at_ms": 1783322926809,
+      "data_mime_type": "text/plain;charset=utf-8",
+      "id": "1783322926809-1",
+      "mime_types": [
+        "text/plain",
+        "text/plain;charset=utf-8",
+        "UTF8_STRING",
+        "chromium/x-internal-source-rfh-token",
+        "text/plain;charset=utf-8",
+        "TEXT",
+        "STRING",
+        "chromium/x-source-url"
+      ],
+      "payload_path": "/home/vikash/.local/state/noctalia/clipboard/entries/1783322926809-1.bin",
+      "pinned": false,
+      "text_preview": "https://youtu.be/deVeOhp_Em4?si=jf_SNVaQ6FzBCaQz"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+[INFO  Sunday 26 July 2026 05:13:08 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=tree-sitter-cli) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Sunday 26 July 2026 05:13:08 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=stylua) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Sunday 26 July 2026 05:13:08 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=shfmt) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Sunday 26 July 2026 05:13:10 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation succeeded for Package(name=stylua)
+[INFO  Sunday 26 July 2026 05:13:10 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation succeeded for Package(name=shfmt)
+[INFO  Sunday 26 July 2026 05:13:11 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation succeeded for Package(name=tree-sitter-cli)
+[INFO  Sunday 26 July 2026 05:16:06 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:40: Executing installer for Package(name=lua-language-server) {
+  debug = false,
+  force = false,
+  strict = false
+}
+[INFO  Sunday 26 July 2026 05:16:07 PM] ...zy/mason.nvim/lua/mason-core/installer/InstallRunner.lua:93: Installation succeeded for Package(name=lua-language-server)

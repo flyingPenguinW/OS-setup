@@ -1,0 +1,66 @@
+{
+	"all": {
+		"ClassModuleCache": {
+			"AccountDetailsButtons": "762538",
+			"AppMount": "668326",
+			"AppOuter": "751564",
+			"Avatar": "653403",
+			"Button": "420833",
+			"ChannelTextAreaButton": "887",
+			"ChatWindow": "354919",
+			"Flex": "582013",
+			"FlowerStar": "166694",
+			"GifFavoriteButton": "680720",
+			"GuildFolder": "195451",
+			"GuildIcon": "641018",
+			"GuildItem": "441174",
+			"GuildsWrapper": "221305",
+			"Input": "498740",
+			"ItemLayerContainer": "113825",
+			"Layers": "417863",
+			"Margins": "522826",
+			"Menu": "979383",
+			"MessageToolbarItems": "997248",
+			"MessagesPopoutTabBar": "668451",
+			"Modal": "156453",
+			"ModalNew": "617736",
+			"ModalSub": "282110",
+			"NameTag": "931531",
+			"Notice": "396769",
+			"NoticePlatform": "789167",
+			"PeoplesNowPlayingMember": "102490",
+			"Scroller": "947876",
+			"SettingsItems": "488920",
+			"Slider": "300839",
+			"Tooltip": "622399",
+			"TooltipGuild": "833971",
+			"UserHeaderUsername": "211180",
+			"UserPopoutBody": "890717",
+			"UserSummaryItem": "250296"
+		},
+		"ModuleIdCache": {
+			"DiscordTag": "297413",
+			"EmojiPickerListRow": "267889",
+			"Menu": "980707",
+			"UnreadDMs": "508404"
+		},
+		"changeLogs": {
+			"BDFDB": "4.5.4",
+			"ReadAllNotificationsButton": "1.8.5"
+		},
+		"choices": {
+			"toastPosition": "right"
+		},
+		"general": {
+			"shareData": true,
+			"showToasts": true,
+			"checkForUpdates": false,
+			"showSupportBadges": false,
+			"useChromium": false
+		},
+		"hashes": {
+			"0BDFDB.data.json": "57d995f0a798d25301103823c8dd78cbaff23414",
+			"0BDFDB.raw.css": "09d4361abbf6390a119b6d7fd069912fb115d966"
+		}
+	}
+}

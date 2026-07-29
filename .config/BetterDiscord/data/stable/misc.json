@@ -1,0 +1,15 @@
+{
+    "version": "1.13.14",
+    "addonlistControls": {
+        "theme": {
+            "view": "grid"
+        }
+    },
+    "drawerStates": {
+        "settings": {
+            "addons": true,
+            "customcss": true,
+            "editor": false
+        }
+    }
+}
